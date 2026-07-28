@@ -10,6 +10,7 @@ import AdminLogin from "../pages/auth/AdminLogin";
 import UserLayout from "../layouts/UserLayout";
 
 import UserDashboard from "../pages/user/UserDashboard";
+import AiGrievance from "../pages/user/AiGrievance";
 import MyGrievances from "../pages/user/MyGrievances";
 import NewGrievance from "../pages/user/NewGrievance";
 import Profile from "../pages/user/Profile";
@@ -48,6 +49,8 @@ function AppRoutes() {
         <Route index element={<Navigate to="dashboard" replace />} />
 
         <Route path="dashboard" element={<UserDashboard />} />
+
+        <Route path="ai-grievance" element={<AiGrievance />} />
 
         <Route path="grievances" element={<MyGrievances />} />
 

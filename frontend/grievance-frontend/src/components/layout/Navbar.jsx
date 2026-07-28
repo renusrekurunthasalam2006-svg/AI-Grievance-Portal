@@ -13,16 +13,16 @@ function Navbar() {
   };
 
   return (
-    <header className="h-16 bg-white border-b flex items-center justify-between px-6">
+    <header className="h-20 bg-slate-900/95 border-b border-slate-800 backdrop-blur-xl flex items-center justify-between px-6 shadow-sm shadow-slate-950/20">
       <div>
-        <h2 className="font-semibold text-lg">Welcome, {user?.full_name}</h2>
-
-        <p className="text-sm text-gray-500">{user?.email}</p>
+        <p className="text-sm uppercase tracking-[0.24em] text-sky-400/80">Welcome back</p>
+        <h2 className="font-semibold text-xl text-white">{user?.full_name || "User"}</h2>
+        <p className="text-sm text-slate-400">{user?.email}</p>
       </div>
 
       <button
         onClick={handleLogout}
-        className="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-lg"
+        className="rounded-2xl bg-gradient-to-r from-red-500 to-orange-500 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-red-500/20 transition hover:scale-[1.01]"
       >
         Logout
       </button>
